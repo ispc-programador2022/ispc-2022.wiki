@@ -1,1 +1,0 @@
-Se trabajó de forma ordenada, la comunicación entre los miembros del equipo fue fluida. Lo hice solo con mis persoanlidades, como la pelicula fragmentado 😄 . La verdad es que no llegué a formar grupos así que traté de completar las actividades a mi manera, prefiero entregar algo de la valoracion final antes que nada 😯
