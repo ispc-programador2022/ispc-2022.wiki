@@ -1,0 +1,1 @@
+Sí, ya que se divulgaron datos personales sin el consentimiento del dueño de las mascotas
