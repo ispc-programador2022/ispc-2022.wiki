@@ -13,19 +13,20 @@ Cabe aclarar que para elaborar dichas páginas no se había pedido consentimient
 
 1) Comenta y/o fundamenta: ¿consideras que se ha cometido alguna infracción o algún delito?
 
-Sí, se cometió una infracción dado que se divulgaron datos personales sin el consentiemiento de los dueños de las mascotas.
+   Sí, se cometió una infracción dado que se divulgaron datos personales sin el consentiemiento de los dueños de las mascotas.
 
 2)  Si la respuesta a la pregunta anterior fue contestada afirmativamente, responde: ¿qué leyes, decretos y/o normas aprendidas pueden haber sido vulneradas?
 
-La ley 25326 es la ley de protección de datos personales también llamada hábeas data, la cual protege si los datos personales de un individuo son usados sin tu consentimiento.
+    La ley 25326 es la ley de protección de datos personales también llamada hábeas data, la cual protege si los datos personales de un individuo son    usados sin tu consentimiento.
 
 3) Si tú fueras uno de los dueños de los animalitos fotografiados cuyos datos personales fueron expuestos; ¿dónde podrías denunciarlos y por qué?
-Pediría la supresión de los datos personales 
-https://www.argentina.gob.ar/aaip/datospersonales/derechos#rectificacionactualizacionosupresion
-Si no consigo una respuesta en el plazo previsto entonces puede denunciarlos ante la Dirección Nacional de Protección de Datos Personales de la Agencia de Acceso a la Información Pública o realizar una presentación judicial, acción de Habeas Data.
+
+  Pediría la supresión de los datos personales 
+  https://www.argentina.gob.ar/aaip/datospersonales/derechos#rectificacionactualizacionosupresion
+  Si no consigo una respuesta en el plazo previsto entonces puede denunciarlos ante la Dirección Nacional de Protección de Datos Personales de la    Agencia de Acceso a la Información Pública o realizar una presentación judicial, acción de Habeas Data.
 
 4) Fundamente quién o quiénes  serían a tu criterio el/los  responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le correspondería a cada uno de ellos?.
 
-A mí criterio es responsable el dueño de la veterinaria ya que es responsable por la página web y la información que contiene. Además es responable ya que no le debería brindar los datos de los dueños al programador.
+   A mí criterio es responsable el dueño de la veterinaria ya que es responsable por la página web y la información que contiene. Además es responable ya que no le debería brindar los datos de los dueños al programador.
 También el programador ya que debería conocer la leyes y es quien divulgo los datos personales.
 Los dueños de las mascotas no ya que ellos dieron los datos de buena fé, no para publicarlos.
