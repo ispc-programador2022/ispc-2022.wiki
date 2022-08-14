@@ -22,6 +22,7 @@ Cabe aclarar que para elaborar dichas páginas no se había pedido consentimient
 3) Si tú fueras uno de los dueños de los animalitos fotografiados cuyos datos personales fueron expuestos; ¿dónde podrías denunciarlos y por qué?
 
   Pediría la supresión de los datos personales 
+  
   https://www.argentina.gob.ar/aaip/datospersonales/derechos#rectificacionactualizacionosupresion
 
   Si no consigo una respuesta en el plazo previsto entonces puede denunciarlos ante la Dirección Nacional de Protección de Datos Personales de la    Agencia de Acceso a la Información Pública o realizar una presentación judicial, acción de Habeas Data.
